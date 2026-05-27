@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Hanken+Grotesk:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000d22;
+  --color-secondary: #fed488;
+  --color-background: #fcf9f8;
+  --font-serif: "Libre Caslon Text", serif;
+  --font-sans: "Hanken Grotesk", sans-serif;
+}
+
+@layer utilities {
+  .btn-3d {
+    box-shadow: 0 6px 0 0 rgba(0,0,0,0.15);
+    transition: transform 0.1s, box-shadow 0.1s;
+  }
+  .btn-3d:active {
+    box-shadow: 0 0 0 0 rgba(0,0,0,0.15);
+    transform: translateY(6px);
+  }
+}
